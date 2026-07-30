@@ -1,0 +1,51 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #fbfbfb;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #1e724c 0%, #2a9863 100%);
+    color: white;
+    padding: 140px 0 90px 0;
+}
+
+.main-icon {
+    font-size: 11rem;
+}
+
+.custom-line {
+    background-color: #0dc1fd; 
+    width: 50px; 
+    height: 3px;
+    border-radius: 2px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.portfolio-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.tech-badge {
+    background-color: #f0f2f5;
+    color: #495257;
+    font-size: 0.8rem;
+    margin-right: 4px;
+    margin-bottom: 6px;
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+footer {
+    background-color: #111111;
+    color: #b3b3b3;
+}
